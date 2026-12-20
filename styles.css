@@ -886,11 +886,12 @@ main {
      deliberately carries no font-size at the top of this file.
      The exceptions are the two px/vw values below, retuned by hand.
      Sized to fill the sheet rather than leave a blank foot: measured against
-     both languages, 12.2px still fits and 12.4px tips the English page onto a
-     second sheet, so this sits one notch under the cliff. Adding a row or a
-     longer value spends that margin — re-check both PDFs after. */
+     both languages, 11.9px still fits and 12px tips the English page onto a
+     second sheet (since "Consultant" lengthened the job description), so this
+     sits one notch under the cliff. Adding a row or a longer value spends that
+     margin — re-check both PDFs after. */
   html {
-    font-size: 12px;
+    font-size: 11.8px;
   }
 
   :root {
